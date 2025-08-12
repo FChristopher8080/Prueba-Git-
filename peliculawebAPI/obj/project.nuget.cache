@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "PM9s4CCRMMU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ander\\OneDrive\\Desktop\\C#\\CRUD,nuevo\\peliculawebAPI\\peliculawebAPI\\peliculawebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ander\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\microsoft.extensions.apidescription.server\\8.0.0\\microsoft.extensions.apidescription.server.8.0.0.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\microsoft.openapi\\1.6.23\\microsoft.openapi.1.6.23.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\swashbuckle.aspnetcore\\9.0.1\\swashbuckle.aspnetcore.9.0.1.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\9.0.1\\swashbuckle.aspnetcore.swagger.9.0.1.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\9.0.1\\swashbuckle.aspnetcore.swaggergen.9.0.1.nupkg.sha512",
+    "C:\\Users\\ander\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.1\\swashbuckle.aspnetcore.swaggerui.9.0.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error al obtener los datos de vulnerabilidad del paquete: No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\ander\\OneDrive\\Desktop\\C#\\CRUD,nuevo\\peliculawebAPI\\peliculawebAPI\\peliculawebAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\ander\\OneDrive\\Desktop\\C#\\CRUD,nuevo\\peliculawebAPI\\peliculawebAPI\\peliculawebAPI.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
